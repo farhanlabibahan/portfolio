@@ -77,7 +77,7 @@ export type Stat = Hideable & { id: string; value: string; label: string };
 /** A photo from a competition, shown in the achievements carousel. */
 export type Highlight = Hideable & {
   id: string;
-  /** Path under /public, e.g. "/portfolio/rjd.jpeg". */
+  /** Path under /public, e.g. "/rjd.jpeg". */
   src: string;
   alt: string;
   /** Short headline, e.g. "Grand Champion — Legal Tech Hackathon 2026". */
@@ -190,7 +190,7 @@ export const DEFAULT_CONTENT: Content = {
   highlights: [
     {
       id: 'h1',
-      src: '/portfolio/rjd.jpeg',
+      src: '/rjd.jpeg',
       alt: 'Res Judicata Digitalis — National ADLASB Legal Tech Hackathon 2026',
       title: 'Grand Champion · National ADLASB Legal Tech Hackathon 2026',
       note: 'Res Judicata Digitalis — ৳30,000 prize, 250+ teams nationwide, only DU team in the 10-team final round.',

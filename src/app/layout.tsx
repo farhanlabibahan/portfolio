@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: '/portfolio/signature-favicon.png',
+        url: '/signature-favicon.png',
         sizes: '64x64',
         type: 'image/png',
       },
