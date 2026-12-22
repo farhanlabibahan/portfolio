@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: '/signature-favicon.png',
+        url: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/signature-favicon.png`,
         sizes: '64x64',
         type: 'image/png',
       },

@@ -6,12 +6,14 @@ const nextConfig = {
   transpilePackages: ['three'],
   eslint: { ignoreDuringBuilds: true },
 
-  // Static export so the site can be served from GitHub Pages / any CDN.
-  // GitHub Pages lowercases the repo path, so the basePath must be lowercase
-  // to match the actual URL (https://farhanlabibahan.github.io/portfolio).
+  // Static export served from https://farhanlabibahan.github.io/portfolio
+  // (lowercase repo path). Plain <img src> ignores basePath, so components
+  // prefix with NEXT_PUBLIC_BASE_PATH.
   output: 'export',
   basePath: '/portfolio',
   assetPrefix: '/portfolio/',
+  trailingSlash: true,
+  env: { NEXT_PUBLIC_BASE_PATH: '/portfolio' },
 };
 
 export default nextConfig;

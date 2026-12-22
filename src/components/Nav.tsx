@@ -71,7 +71,7 @@ export function Nav() {
       >
         <img
           className="nav-avatar"
-          src="/ahan.jpeg"
+          src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/ahan.jpeg`}
           alt={content.name}
           width="40"
           height="40"

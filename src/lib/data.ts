@@ -190,7 +190,7 @@ export const DEFAULT_CONTENT: Content = {
   highlights: [
     {
       id: 'h1',
-      src: '/rjd.jpeg',
+      src: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/rjd.jpeg`,
       alt: 'Res Judicata Digitalis — National ADLASB Legal Tech Hackathon 2026',
       title: 'Grand Champion · National ADLASB Legal Tech Hackathon 2026',
       note: 'Res Judicata Digitalis — ৳30,000 prize, 250+ teams nationwide, only DU team in the 10-team final round.',

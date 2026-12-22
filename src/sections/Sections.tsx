@@ -526,7 +526,7 @@ export function Sections() {
         <Reveal delay={0.2}>
           <div className="hero-avatar">
             <img
-              src="/ahan.jpeg"
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/ahan.jpeg`}
               alt={content.name}
               width={240}
               height={240}
